@@ -4,3 +4,5 @@ report/
 cypress/videos
 .DS_Store
 cypress/screenshots
+results/
+cypress/screenshots*/
